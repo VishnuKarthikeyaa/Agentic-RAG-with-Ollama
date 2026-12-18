@@ -1,0 +1,80 @@
+VISHNU KARTHIKEYAA J. AI & Data Science Engineer • Systems Architect •
+Full-Stack Developer Erode, Tamil Nadu, India | +91 9786509313 |
+vishnukarthikeyaa80@gmail.com github.com/VishnuKarthikeyaa |
+linkedin.com/in/vishnu-karthikeyaa-300030375
+
+PROFESSIONAL SUMMARY AI & Data Science undergraduate specializing in
+agentic workflows, production full-stack systems, and low-latency vector
+retrieval engines. Proven track record deploying end-to-end
+architectures using Python, FastAPI, React, and Supabase/PostgreSQL.
+National-level hackathon finalist across 11+ competitive engineering
+challenges, combining rigorous systems thinking with agile product
+delivery.
+
+TECHNICAL SKILLS Core AI & ML: Agentic AI, Retrieval-Augmented
+Generation (RAG), Vector Embeddings, Semantic Search, NLP, Google Gemini
+API Languages: Python, C/C++, SQL (PostgreSQL), JavaScript (ES6+),
+HTML5/CSS3 Backend & Systems: FastAPI, Node.js, RESTful APIs, Supabase
+(RLS, Postgres RPC), Git, GitHub, Linux/Bash Frontend & Cloud: React.js,
+Vite, Responsive Architecture, Netlify, Cloudflare, Modern UI/UX
+Engineering Hardware & Embedded: Embedded C / Arduino Architecture,
+Sensor Interfacing, Automation Logic, Circuit Simulation (Wokwi)
+
+PROFESSIONAL & ENGINEERING EXPERIENCE Software Engineering Lead | GMS
+Nova Tech (2025 - Present) - Engineered backend application services and
+optimized data workflows to improve system reliability, data
+consistency, and pipeline throughput. - Collaborated in cross-functional
+agile sprints, contributing to modular REST API development and
+architectural validation.
+
+Technical Lead & Systems Architect | Motion Vault (Nov 2025 - Present) -
+Architected full-stack web infrastructure using Vite, React, and
+Supabase, implementing Row-Level Security (RLS) data pipelines and
+candidate submission APIs. - Engineered automated workflows and directed
+technical delivery across web products, UI/UX pipelines, and interactive
+digital interfaces. - Founded and mentored a developer community
+initiative, leading technical training pipelines and structured
+challenges for 100+ student engineers.
+
+Hardware Systems Lead | Quantum Hub Ecosystem (2025 – Present) -
+Directing embedded system prototyping for cost-constrained IoT safety
+solutions; engineered an automated electrical load-cutoff controller
+designed to operate within a ₹3,000 unit bill-of-materials (BOM) budget.
+
+FLAGSHIP SYSTEMS & ENGINEERING PROJECTS CSOM-E — Cognitive
+Self-Optimizing Mutating Agent [Google Gemini 2.5 Flash, Agentic
+Architecture, Python] - Engineered an autonomous, self-optimizing
+mutating AI agent for the Mutagent Challenge at HackIndia / Spark 11
+(Team CODE X). - Developed backend orchestration, database schema, and
+mutation pipeline components (Mutagen/Helix integration) prior to core
+agent deployment.
+
+NOOLARIVU — Source-Grounded Multilingual Knowledge Intelligence [RAG,
+Supabase, PostgreSQL, pgvector] - Architected an evidence-grounded
+multilingual retrieval system for AUREX’26 supporting Tamil, English,
+and Tanglish domain queries. - Integrated ~1,330 Project Madurai
+historical records into Supabase, implementing custom
+match_document_chunks RPC vector search with 10/10 test pass rate.
+
+Bharat Climate Twin [Python 3.12, FastAPI, Vite, Dashboard Analytics] -
+Developed a real-time climate intelligence system during a 36-hour
+national-level NIT / TCS Foundation hackathon (Team Gurusekthra). -
+Selected among ~3,500 participating national teams; engineered
+high-throughput FastAPI backend endpoints and interactive Vite
+analytical visualizations.
+
+NISAR Earth Surface Stability Intelligence [NASA-ISRO SAR Analytics,
+Geospatial AI] - Formulated a predictive geospatial solution for
+Bharatiya Antariksh Hackathon 2026 / NASA Space Apps analyzing
+multi-temporal NISAR SAR data to detect long-term ground deformation.
+
+HONORS & COMPETITIONS - Smart India Hackathon (SIH) 2026: Shortlisted
+for National Finals (Problem Statement: SIH26120). - NIT / TCS
+Foundation Hackathon: Selected in top tier among ~3,500 national
+competing teams. - HackIndia / Spark 11: Finalist & jury presentation
+for CSOM-E mutating agent system. - AUREX’26 Track 05: Product &
+Technology Lead for NOOLARIVU multilingual knowledge engine.
+
+EDUCATION B.Tech in Artificial Intelligence & Data Science Erode
+Sengunthar Engineering College, Tamil Nadu | Expected Graduation:
+November 2029 | CGPA: 7.8
